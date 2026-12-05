@@ -43,3 +43,4 @@ minha experiência de qualidade para software. *(em desenho — dezembro/2026)*
 ## Contato
 
 - GitHub: https://github.com/tiagopassosdev-dot
+- https://www.linkedin.com/in/tiago-passos-dev
